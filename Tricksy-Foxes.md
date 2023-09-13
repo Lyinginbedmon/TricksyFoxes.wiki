@@ -1,3 +1,5 @@
 Tricksy Foxes are an enlightened form of the wild fox. They are devout and loyal, following the instructed behaviours of their master, whom they identify by their [Sage Hat](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Items#sage-hat).
 
 Their clothing can be dyed using any dye item, and reset to its natural deep red using a wet sponge (the sponge is not consumed). This is purely cosmetic and does not affect their behaviour.
+
+Tricksy Foxes each have a [behaviour tree](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Behaviour-Trees), which their master can modify as necessary to educate them on how to perform various tasks.
