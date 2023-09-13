@@ -1,0 +1,25 @@
+Behaviours trees are a popular AI architecture that has been utilised in numerous video games over the years. In Tricksy Foxes, they are the origin of the "Tricksy" aspect which the mod is built around, allowing enlightened mobs to be taught to perform various tasks as needed.
+
+Trees are built from a variety of interconnected nodes. Each node performs a specific function, and taken as a whole they provide a flexible and dynamic AI system. The nodes available, and their associated variants, to enlightened mobs are explained below.
+
+# Control Flow
+As the name may imply, these nodes control how activity flows through the tree. In other systems they are referred to generically as "selector" or "fallback" nodes.
+## Sequential
+This variant will proceed through its child nodes one after another, until either all of them have succeeded or one has failed.
+## Selector
+This variant will identify the first viable child node it has and continue executing it until it returns an end state (either success or failure).
+## Reactive
+This variant will execute all of its child nodes simultaneously until any of them fail or all of them return success.
+
+# Leaf
+Leaf nodes perform an action, typically something simple like dropping a held item or sleeping, and never have child nodes. They are akin to the leaves on the branches of a tree, and are also known as "action" nodes.
+
+# Condition
+These nodes perform a simple check and return success or failure. These nodes allow the mob to adjust its behaviour according to its circumstances, such as by sleeping only when its health is sufficiently low.
+
+# Decorator
+Decorator nodes always have a single child node and either alter their own result based on the result of the child or alter the behaviour of the child node in some fashion.
+## Inverter
+This decorator always returns the opposite value of the child node, either success when it fails or failure when it succeeds. If the child node returns that it is still running, the inverter does as well. This is particularly useful to reverse the output of a condition, allowing the mob to react when a condition _isn't_ met.
+## Delay
+A delay node will wait a certain number of seconds before executing the child node as normal. This is useful if the mob needs to wait for a period inbetween actions, such as to wait for a furnace to smelt something or to flip a lever to close a sluggish redstone door after opening it.
