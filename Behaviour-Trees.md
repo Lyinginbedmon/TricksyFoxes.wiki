@@ -5,11 +5,11 @@ Trees are built from a variety of interconnected nodes. Each node performs a spe
 # Control Flow
 As the name may imply, these nodes control how activity flows through the tree. In other systems they are referred to generically as "selector" or "fallback" nodes.
 ## Sequential
-This variant will proceed through its child nodes one after another, until either all of them have succeeded or one has failed.
+This variant will proceed through its child nodes one after another, until either all of them have succeeded or one has failed. This represents the majority of automation needs.
 ## Selector
-This variant will identify the first viable child node it has and continue executing it until it returns an end state (either success or failure).
+This variant will identify the first viable child node it has and continue executing it until it returns an end state (either success or failure). This allows the behaviour tree to examine different possible courses of action.
 ## Reactive
-This variant will execute all of its child nodes simultaneously until any of them fail or all of them return success.
+This variant will execute all of its child nodes simultaneously until any of them fail or all of them return success. This is most useful for performing a behaviour as long as a certain condition is valid.
 
 # Leaf
 Leaf nodes perform an action, typically something simple like dropping a held item or sleeping, and never have child nodes. They are akin to the leaves on the branches of a tree, and are also known as "action" nodes.
