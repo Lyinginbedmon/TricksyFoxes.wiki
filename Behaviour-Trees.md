@@ -1,6 +1,12 @@
-Behaviours trees are a popular AI architecture that has been utilised in numerous video games over the years. In Tricksy Foxes, they are the origin of the "Tricksy" aspect which the mod is built around, allowing enlightened mobs to be taught to perform various tasks as needed.
+Behaviours trees are a popular AI architecture that has been utilised in numerous video games over the years. In [Tricksy Foxes](https://github.com/Lyinginbedmon/TricksyFoxes/wiki), they are the origin of the "Tricksy" aspect which the mod is built around, allowing enlightened mobs to be taught to perform various tasks as needed.
 
-Trees are built from a variety of interconnected nodes. Each node performs a specific function, and taken as a whole they provide a flexible and dynamic AI system. The nodes available, and their associated variants, to enlightened mobs are explained below. Many nodes accept input values derived from one or more [whiteboards](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Whiteboards), depending on their exact variant, allowing them to alter their function according to context.
+Trees are built from a variety of interconnected nodes. Each node performs a specific function, and taken as a whole they provide a flexible and dynamic AI system. The nodes available, and their associated variants, to enlightened mobs are explained below. Many nodes additionally accept input values derived from one or more [whiteboards](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Whiteboards), depending on their exact variant, allowing them to alter their function according to context.
+
+# Node Types
+* [Control Flow](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Behaviour-Trees#control-flow)
+* [Leaf](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Behaviour-Trees#leaf)
+* [Condition](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Behaviour-Trees#condition)
+* [Decorator](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Behaviour-Trees#decorator)
 
 # Control Flow
 As the name may imply, these nodes control how activity flows through the tree. In other systems they are referred to generically as "selector" or "fallback" nodes.
