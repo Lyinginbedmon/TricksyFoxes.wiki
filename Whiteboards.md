@@ -2,7 +2,7 @@ Whiteboards are where foxes keep all the information they need to do what they n
 
 Every value in a whiteboard (aka whiteboard object) has a specific identifier, contain its name, data type, and the whiteboard it comes from. This allows the foxes to retrieve it regardless of where it actually is. Some objects can even be treated as objects of a different data type, such as treating entities as positions for the purposes of determining a destination.
 
-Whilst all whiteboards of all types start with a selection of values already available, such as the fox's health, attack target, and closest master, players can also add static values to either the global whiteboard or that of a specific fox using the Prescient Scroll. The scroll also allows the player to create a singular value containing a set of values of the same type, such as points on a patrol route or a herd of livestock to breed.
+Whilst all whiteboards of all types start with a selection of values already available, such as the fox's health, attack target, and closest master, players can also add static values to either the global whiteboard or that of a specific fox using the Prescient Scroll. The scroll also allows the player to create a singular value containing a set of values of the same type, such as points on a patrol route or a herd of livestock to breed. These values can be deleted from a fox's whiteboard if necessary using it's UI.
 
 There are currently 5 main types of whiteboard object:
 
