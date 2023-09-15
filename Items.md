@@ -1,5 +1,11 @@
 # Bottle O' Prescience
+[Prescience](https://www.google.com/search?q=prescience+meaning) is a substance resulting from the combination of a Bottle O' Enchanting and an Amethyst Shard. It is a relatively large bottle and can be placed, emitting a low light level.
 
 # Periapt O' Prescience
+This periapt is a [Bottle O' Prescience] on a Lead, allowing it to be given to a mob to wear around its neck. The periapt helps the mob to comprehend both what they experience as well as the implications of those experiences, speeding their way towards enlightenment.
 
 # Sage Hat
+A Sage Hat is vital to impressing upon enlightened mobs that you are to be respected. It is crafted with Gold Ingots, an Amethyst Shard, and Leather and provides the same properties as a Leather Helmet. Right-clicking an enlightened mob will store the player's UUID inside of the hat and, if the mob does not already have a master, will endear it to follow the instruction of whosoever wieldeth a hat with the same UUID (whether worn or held in either hand).
+
+# Prescient Scroll
+The Prescient Scroll is a result of imbuing a sheet of Paper with a little bit of insight, and allows the player to mark various things for use in a [whiteboard](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Whiteboards). The scroll is consumed by the addition process.
