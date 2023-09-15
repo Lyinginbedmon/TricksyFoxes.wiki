@@ -6,17 +6,17 @@ Whilst all whiteboards of all types start with a selection of values already ava
 
 There are currently 5 main types of whiteboard object:
 
-## Number
+# Number
 A simple number ranging from 0 to <functionally infinite>, such as the current total armour of a fox.
 
-## Boolean
+# Boolean
 A simple yes/no value, such as whether the fox has its hands full or is on the ground.
 
-## Position
+# Position
 A point in 3D block space in the world, such as the world spawn point. This value also includes the face of the specified block, such as the top of a hopper or the side of a furnace.
 
-## Entity
+# Entity
 A creature in the world, such as whatever the fox is currently attacking or its master. These values are slightly less reliable than the others as the specified entity must be loaded in order for the value to be useful. Entity values can also be treated as positions, specifying the block the entity is located in.
 
-## Item
+# Item
 An item or stack of items, like the fox's helmet or sword. Item values can be treated as numbers, specifying how many items are in the stack.
