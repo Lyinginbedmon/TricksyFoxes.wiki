@@ -21,9 +21,13 @@ These nodes perform a simple check and return success or failure. These nodes al
 Decorator nodes always have a single child node and either alter their own result based on the result of the child or alter the behaviour of the child node in some fashion.
 ## Inverter
 This decorator always returns the opposite value of the child node, either success when it fails or failure when it succeeds. If the child node returns that it is still running, the inverter does as well. This is particularly useful to reverse the output of a condition, allowing the mob to react when a condition _isn't_ met.
-## Always Failure
-The only end state this node will only ever return is failure, regardless the actual state returned by its child node.
-## Always Success
-Similar to the Always Failure decorator, this node will only return success, excepting their child node is running.
+## Force Failure
+The only end state this node will only ever return is failure, regardless the actual state returned by its child node. An example of usage would be to ensure a selector runs a momentary action (such as cycling a list value or setting an attack target) without ending the present tick.
+## Force Success
+Similar to the Always Failure decorator, this node will only return success, excepting their child node is running. This can be useful if you want a sequence to continue regardless of whether or not an action was successful.
 ## Delay
 A delay node will wait a certain number of seconds before executing the child node as normal. This is useful if the mob needs to wait for a period inbetween actions, such as to wait for a furnace to smelt something or to flip a lever to close a sluggish redstone door after opening it.
+## Repeat
+This decorator will return running until its child node has been run a certain number of times or returns failure. An example usage might be to drain up to N items from a container at a time.
+## Retry
+Similar to Repeat, this node will repeatedly run its child node until either a certain number of attempts have been made or it returns success.
