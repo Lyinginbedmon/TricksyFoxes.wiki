@@ -1,3 +1,5 @@
+[Tricksy Foxes](https://github.com/Lyinginbedmon/TricksyFoxes/wiki) does not add any new ores or world generation features, so can be used both from the beginning of a new world or in an existing one without worry.
+
 # Bottle O' Prescience
 [Prescience](https://www.google.com/search?q=prescience+meaning) is a substance resulting from the combination of a Bottle O' Enchanting and an Amethyst Shard. It is a relatively large bottle and can be placed, emitting a low light level.
 
