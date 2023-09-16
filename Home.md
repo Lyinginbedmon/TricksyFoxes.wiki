@@ -1,4 +1,4 @@
-Welcome to the TricksyFoxes wiki!
+Welcome to the Tricksy Foxes wiki!
 
 This mod is currently in early alpha and things ingame may not be exactly as they are described in the following pages.
 
