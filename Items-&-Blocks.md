@@ -9,7 +9,7 @@ This periapt is a [Bottle O' Prescience](https://github.com/Lyinginbedmon/Tricks
 # Sage Hat
 A Sage Hat is vital to impressing upon enlightened mobs that you are to be respected. It is crafted with Gold Ingots, an Amethyst Shard, and Leather and provides the same properties as a Leather Helmet.
 
-Right-clicking an enlightened mob will store the player's UUID inside of the hat and, if the mob does not already have a master, will endear it to follow the instruction of whosoever wieldeth a hat with the same UUID (whether worn or held in either hand).
+Right-clicking an enlightened mob will store the player's UUID inside of the hat and, if the mob does not already follow a sage, will endear it to follow the instruction of whosoever wieldeth a hat with the same UUID (whether worn or held in either hand).
 
 # Prescient Scroll
 The Prescient Scroll is a result of imbuing a sheet of Paper with a little bit of insight, and allows the player to mark various things for use in a [whiteboard](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Whiteboards). The scroll is consumed by the addition process and the resulting stored value inherits the display name of the scroll item stack (hence, use an anvil to make them more distinct).
