@@ -15,4 +15,9 @@ Right-clicking an enlightened mob will store the player's UUID inside of the hat
 # Prescient Scroll
 The Prescient Scroll is a result of imbuing a sheet of Paper with a little bit of insight, and allows the player to mark various things for use in a [whiteboard](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Whiteboards). The scroll is consumed by the addition process and the resulting stored value inherits the display name of the scroll item stack (hence, use an anvil to make them more distinct).
 
-To select a value type, hold shift and right-click the note in your inventory to cycle between them. To clear the note, shift and right-click it whilst not looking at anything.
+To select a value type, hold shift and right-click the note in your inventory to cycle between them. To clear the note, shift and right-click it whilst not looking at anything. Different types of note can be added to in particular ways:
+* Items - Crafting the item with the note in the crafting table.
+* Number - Crafting the note with an equivalent volume of paper in the crafting table. This functionally limits number values to between 0 and 512.
+* Yes/No - Crafting the note with either black dye (no) or white dye (yes)
+* Entities - Shift + right-click the creature with the note
+* Positions - Shift + right-click the block with the note. This will also store what side of the block was targeted, which is useful for managing furnaces and the like.
