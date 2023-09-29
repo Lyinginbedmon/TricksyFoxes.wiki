@@ -2,6 +2,11 @@ Behaviours trees are a popular AI architecture that has been utilised in numerou
 ![An example behaviour tree](https://github.com/Lyinginbedmon/TricksyFoxes/assets/7865059/562c87b6-69c0-42b7-851d-63c865c71b33)
 Trees are built from a variety of interconnected nodes. Each node performs a specific function, and taken as a whole they provide a flexible and dynamic AI system. The nodes available, and their associated variants, to enlightened mobs are explained below. Many nodes additionally accept input values derived from one or more [whiteboards](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Whiteboards), depending on their exact variant, allowing them to alter their function according to context.
 
+# The Basics
+Nodes are objects of a certain type and subtype that perform a calculation and return a result. This result can be success, failure, or running (if a calculation needs more time to finish). The calculation can be based on the result of a descendant node (as with most decorator and control flow nodes), on a specific circumstantial condition (as with all condition nodes), or on an ingame action (as with leaf nodes). Nodes can only have one parent node and may have many child nodes (with the exception of condition and leaf nodes, which cannot).
+
+Every tick, the behaviour tree updates by following the path laid out through the nodes based on their result. If a node returns failure, the path generally continues until another node returns a different result, but this is subject to how the tree is structured.
+
 # Node Types
 * [Control Flow](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Behaviour-Trees#control-flow)
 * [Leaf](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Behaviour-Trees#leaf)
