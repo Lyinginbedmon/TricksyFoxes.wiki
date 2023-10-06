@@ -41,8 +41,14 @@ The only end state this node will only ever return is failure, regardless the ac
 * ## Force Success
 Similar to the Always Failure decorator, this node will only return success, excepting their child node is running. This can be useful if you want a sequence to continue regardless of whether or not an action was successful.
 * ## Delay
+> **Inputs**: The number of seconds to delay (default: 1)
+
 A delay node will wait a certain number of seconds before executing the child node as normal. This is useful if the mob needs to wait for a period inbetween actions, such as to wait for a furnace to smelt something or to flip a lever to close a sluggish redstone door after opening it.
 * ## Repeat
+> **Inputs**: The number of times to repeat (default: 4)
+
 This decorator will return running until its child node has been run a certain number of times or returns failure. An example usage might be to drain up to N items from a container at a time.
 * ## Retry
+> **Inputs**: The number of times to retry (default: 4)
+
 Similar to Repeat, this node will repeatedly run its child node until either a certain number of attempts have been made or it returns success.
