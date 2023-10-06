@@ -51,7 +51,7 @@ These variants all relate to committing adorable violence. Enlightenment is rare
 ## Melee Attack
 **Inputs**: An entity
 
-Makes the mob attack the given entity with whatever is held in its main hand. Returns failure if the entity is too far away or the attack was otherwise unsuccessful.
+Makes the mob attack the given entity with whatever is held in its main hand. Returns failure if the entity is too far away or the attack was otherwise unsuccessful, as well as if the target entity is the mob itself.
 ## Set Target
 **Inputs**: An entity
 
