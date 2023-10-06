@@ -45,9 +45,9 @@ The mob attempts to pick up the specified item, either entirely or as much as it
 ## Swap Held Items
 Simply put, this causes the mob to swap the item in its mainhand with the item in its offhand.
 ## Unequip Item
-**Inputs**: The index of the armour slot to unequip (default: 0)
+**Inputs**: The optional index of the armour slot to unequip
 
-Causes the equipped armour item in the given slot to be dropped as an item entity. Returns failure if the item cannot be unequipped or the slot is empty.
+Causes the equipped armour item in the given slot, or the first occupied item (helmet -> boots) if no slot is provided, to be dropped as an item entity. Returns failure if the item cannot be unequipped or the slot is empty.
 * 0 = Boots
 * 1 = Pants
 * 2 = Chestplate
