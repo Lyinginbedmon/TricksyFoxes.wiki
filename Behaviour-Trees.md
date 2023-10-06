@@ -22,10 +22,12 @@ This variant will proceed through its child nodes one after another, until eithe
 * ## Selector
 This variant will identify the first viable child node it has and continue executing it until it returns an end state (either success or failure). This allows the behaviour tree to examine different possible courses of action.
 * ## Reactive
-This variant will execute all of its child nodes simultaneously until any of them fail or all of them return success. This is most useful for performing a behaviour as long as a certain condition is valid.
+This variant will execute all of its child nodes simultaneously until any of them fail or all of them return success. This is most useful for performing a behaviour only as long as a certain condition is valid, or for combining multiple conditions together.
 
 # Leaf
 Leaf nodes perform an action, typically something simple like dropping a held item or sleeping, and never have child nodes. They are akin to the leaves on the branches of a tree, and are also known as "action" nodes.
+
+There are many leaf node variants available, [see their page](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Leaf-Nodes) for further details.
 
 # Condition
 These nodes perform a simple check and return success or failure. These nodes allow the mob to adjust its behaviour according to its circumstances, such as by sleeping only when its health is sufficiently low.
