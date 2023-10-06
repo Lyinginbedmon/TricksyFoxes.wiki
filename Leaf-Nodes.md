@@ -23,13 +23,37 @@ Sorts a list of positions based on their distance to the given position. Returns
 # Inventory Actions
 These actions deal with manipulating inventories, both in the context of the mob's equipment and held items and inside of inventories like furnaces and chests.
 ## Drop Held Item
+**Inputs**: An optional amount of items to drop
+
+Causes the mob to drop the item held in its mainhand (either the entire stack or up to N units of it, depending on the input number).
 ## Equip Item
+**Inputs**: An optional item filter
+
+Makes the mob attempt to equip the armour item in its mainhand, returning failure if it can't for whatever reason or the item doesn't match the filter.
 ## Extract Item
+**Inputs**: The block position of the inventory to extract from, the side of the inventory to extract from (default: down), and an optional item filter
+
+Makes the mob extract one (1) item matching the filter from whatever slot(s) are available from the given side of the given inventory. Returns failure if the inventory is too far away, if there's nothing to extract or that matches the filter, or if the mob's mainhand cannot hold the item that would be extracted.
 ## Insert Item
+**Inputs**: The block position of the inventory to insert into, the side of the inventory to insert into (default: up), an optional amount of items to insert, and an optional item filter
+
+Makes the mob attempt to insert the contents of its mainhand into the given face of the given inventory, provided it matches the filter. Returns failure if the inventory is too far away, if it has nothing to insert or not enough to meet the amount set, or if the item just won't fit in the inventory.
 ## Pick Up
+**Inputs**: A target item entity
+
+The mob attempts to pick up the specified item, either entirely or as much as it can based on what it is currently holding in its main hand. Returns failure if the entity isn't an item, if the entity is too far away, or if the mob can't pick up the item at all because of its current held item.
 ## Swap Held Items
 Simply put, this causes the mob to swap the item in its mainhand with the item in its offhand.
 ## Unequip Item
+**Inputs**: The index of the armour slot to unequip (default: 0)
+
+Causes the equipped armour item in the given slot to be dropped as an item entity. Returns failure if the item cannot be unequipped or the slot is empty.
+* 0 = Boots
+* 1 = Pants
+* 2 = Chestplate
+* 3 = Helmet
+
+Values above 3 or below 0 are clamped to be 3 or 0 respectively.
 # Getter Actions
 "Getter" actions are so called because they "get" a value from somewhere else, such as by scanning the vicinity of the mob or retrieving a specific detail about someone else. Each of these variants requires an appropriate non-system local whiteboard entry to store their result in.
 ## Get Assailant
@@ -47,6 +71,9 @@ Identifies the closest mob within range (max 16 blocks) around the given positio
 # Interaction Actions
 These actions typically concentrate on interacting with blocks and other mobs, most commonly as though they were a player right-clicking on them.
 ## Activate Block
+**Inputs**: The block position to activate
+
+Actives the given block as though it were right-clicked by a player, provided it is within range. Returns failure if it is too far away or the right-click didn't do anything.
 # Combat Actions
 These variants all relate to committing adorable violence. Enlightenment is rarely safeguarded solely through pacifism after all.
 ## Melee Attack
