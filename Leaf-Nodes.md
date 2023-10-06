@@ -31,7 +31,7 @@ These actions deal with manipulating inventories, both in the context of the mob
 Simply put, this causes the mob to swap the item in its mainhand with the item in its offhand.
 ## Unequip Item
 # Getter Actions
-"Getter" actions are so called because they "get" a value from somewhere else, such as by scanning the vicinity of the mob of retrieving a specific detail about someone else. Each of these variants requires an appropriate non-system local whiteboard entry to store their result in.
+"Getter" actions are so called because they "get" a value from somewhere else, such as by scanning the vicinity of the mob or retrieving a specific detail about someone else. Each of these variants requires an appropriate non-system local whiteboard entry to store their result in.
 ## Get Assailant
 ## Get Nearest Item
 ## Get Nearest Monster
