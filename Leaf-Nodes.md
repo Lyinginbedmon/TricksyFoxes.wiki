@@ -45,6 +45,7 @@ Identifies the closest matching item entity (or just the closest if no filter is
 
 Identifies the closest mob within range (max 16 blocks) around the given position.
 # Interaction Actions
+These actions typically concentrate on interacting with blocks and other mobs, most commonly as though they were a player right-clicking on them.
 ## Activate Block
 # Combat Actions
 These variants all relate to committing adorable violence. Enlightenment is rarely safeguarded solely through pacifism after all.
