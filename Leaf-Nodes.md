@@ -1,3 +1,4 @@
+Since a behaviour tree system can largely be said to be only as useful as the extent of its available leaf nodes, this page attempts to categorise and detail all the various actions that enlightened mobs can undertake.
 # Index
 * [Actions pertaining to the local whiteboard](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Leaf-Nodes/_edit#whiteboard-actions)
 * [Actions that deal with manipulating inventories](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Leaf-Nodes/_edit#inventory-actions)
