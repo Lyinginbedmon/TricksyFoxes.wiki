@@ -1,3 +1,10 @@
+# Index
+* [Actions pertaining to the local whiteboard](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Leaf-Nodes/_edit#whiteboard-actions)
+* [Actions that deal with manipulating inventories](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Leaf-Nodes/_edit#inventory-actions)
+* [Actions that retrieve values](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Leaf-Nodes/_edit#getter-actions)
+* [Actions that involve interacting with blocks or entities](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Leaf-Nodes/_edit#interaction-actions)
+* [Actions involved with combat](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Leaf-Nodes/_edit#combat-actions)
+* [Miscellaneous actions](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Leaf-Nodes/_edit#miscellaneous-actions)
 # Whiteboard Actions
 Whiteboard actions predominantly deal with manipulating the contents of the local whiteboard.
 ## Copy Value
@@ -13,6 +20,7 @@ Cycles the value of the given reference, placing the first entry in the list at 
 
 Sorts a list of positions based on their distance to the given position. Returns failure if the given value is not a list.
 # Inventory Actions
+These actions deal with manipulating inventories, both in the context of the mob's equipment and held items and inside of inventories like furnaces and chests.
 ## Drop Held Item
 ## Equip Item
 ## Extract Item
@@ -21,12 +29,14 @@ Sorts a list of positions based on their distance to the given position. Returns
 ## Swap Held Items
 ## Unequip Item
 # Getter Actions
+"Getter" actions are so called because they "get" a value from somewhere else, such as by scanning the vicinity of the mob of retrieving a specific detail about someone else. Each of these variants requires an appropriate non-system local whiteboard entry to store their result in.
 ## Get Assailant
 ## Get Nearest Item
 ## Get Nearest Monster
 # Interaction Actions
 ## Activate Block
 # Combat Actions
+These variants all relate to committing adorable violence. Enlightenment is rarely safeguarded solely through pacifism after all.
 ## Melee Attack
 **Inputs**: An entity
 
