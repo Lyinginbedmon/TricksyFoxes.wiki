@@ -33,8 +33,17 @@ Simply put, this causes the mob to swap the item in its mainhand with the item i
 # Getter Actions
 "Getter" actions are so called because they "get" a value from somewhere else, such as by scanning the vicinity of the mob or retrieving a specific detail about someone else. Each of these variants requires an appropriate non-system local whiteboard entry to store their result in.
 ## Get Assailant
-## Get Nearest Item
-## Get Nearest Monster
+**Inputs**: An entity (or the mob)
+
+Retrieves the most recent entity that attacked the given entity.
+## Nearest Item
+**Inputs**: A position around which to search (or the mob's position), a range to search (or 4 blocks), and an optional item filter
+
+Identifies the closest matching item entity (or just the closest if no filter is provided) within range (max 16 blocks) around the given position.
+## Nearest Monster
+**Inputs**: A position around which to search (or the mob's position), a range to search (or 4 blocks)
+
+Identifies the closest mob within range (max 16 blocks) around the given position.
 # Interaction Actions
 ## Activate Block
 # Combat Actions
