@@ -85,7 +85,7 @@ These actions typically concentrate on interacting with blocks and other mobs, m
 * ## Activate Block
 > **Inputs**: The block position to activate
 
-Actives the given block as though it were right-clicked by a player, provided it is within range. Returns failure if it is too far away or the right-click didn't do anything.
+Activates the given block as though it were right-clicked by a player, provided it is within range. Returns failure if it is too far away or the right-click didn't do anything.
 
 ***
 
