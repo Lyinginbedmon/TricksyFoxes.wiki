@@ -86,6 +86,10 @@ These actions typically concentrate on interacting with blocks and other mobs, m
 > **Inputs**: The block position to activate
 
 Activates the given block as though it were right-clicked by a player, provided it is within range. Returns failure if it is too far away or the right-click didn't do anything.
+* ## Use Item On
+> **Inputs**: A block position or entity
+
+Interacts with the given position or entity using the mainhand item, such as to bonemeal crops, place blocks, or shear sheep. Affects the held item accordingly and returns failure if the interaction failed or the specified entity was invalid.
 
 ***
 
