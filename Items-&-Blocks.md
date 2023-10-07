@@ -15,7 +15,7 @@ Right-clicking an enlightened mob will store the player's UUID inside of the hat
 # Prescient Scroll
 The Prescient Scroll is a result of imbuing a sheet of Paper with a little bit of insight, and allows the player to mark various things for use in a [whiteboard](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Whiteboards).
 
-To add the value to a fox's personal whiteboard, right-click them with the note after naming it in an anvil. To add to a sage's whiteboard, left-click the finalised scroll on to a Sage Hat in the inventory. To prevent the scroll from being used up when given to a mob or added to a sage whiteboard, craft it together with any candle to seal it.
+To add the value to a fox's personal whiteboard, right-click them with the note after naming it in an anvil. To add to a sage's whiteboard, left-click the finalised scroll on to a [Sage Hat](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Items-&-Blocks#sage-hat) in the inventory. To prevent the scroll from being used up when given to a mob or added to a sage whiteboard, craft it together with any candle to seal it.
 
 To select a value type, hold shift and right-click the note in your inventory to cycle between them. To clear the note, shift and right-click it whilst not looking at anything. Different types of note can be added to in particular ways:
 * Items - Crafting the item with the note in the crafting table.
