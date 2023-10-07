@@ -25,4 +25,4 @@ To select a value type, hold shift and right-click the note in your inventory to
 * Positions - Shift + right-click the block with the note. This will also store what side of the block was targeted, which is useful for managing furnaces and the like.
 
 # Scripture
-A Scripture is a hefty tome crafted with eight (8) Prescient Scrolls and a Book & Quill, and is used for the storing, reviewing, and pasting of entire behaviour trees. The contained tree can be viewed in a read-only fashion by right-clicking, and can be sealed by crafting the scripture with any candle to prevent it from being overwritten in future.
+A Scripture is a hefty tome crafted with eight (8) [Prescient Scrolls](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Items-&-Blocks#prescient-scroll) and a Book & Quill, and is used for the storing, reviewing, and pasting of entire behaviour trees. The contained tree can be viewed in a read-only fashion by right-clicking, and can be sealed by crafting the scripture with any candle to prevent it from being overwritten in future.
