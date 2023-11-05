@@ -10,7 +10,8 @@ Once the mob has accrued the necessary accomplishments, it will receive the Rege
 # Accomplishments
 There are many possible steps on the road to enlightenment, they can differ considerably in challenge, and not all of them are necessary in its pursuit. The exact means by which a nascent mob becomes enlightened differs between different mob types.
 * Dimensional Travel - Visit any dimension via a portal
-* Visit the Overworld/Nether/End - Visit the corresponding specific dimension (note: existing in a dimension when first given a periapt does not qualify as visiting that dimension)
+* Visit the Overworld/Nether/End - Visit the corresponding specific dimension
+> **Note**: existing in a dimension when first given a periapt does not qualify as visiting that dimension
 * Squire - Be present when the Ender Dragon is defeated
 * Cloudseeker - Reach the highest point of the Overworld
 * Outside The Box - Stand atop the Nether ceiling
