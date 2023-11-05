@@ -1,7 +1,7 @@
 > **Enlightenment** (noun):
 > * the action of enlightening or the state of being enlightened.
 
-Enlightenment is the process by which a nascent tricksy mob (such as a conventional Minecraft fox) because its Tricksy counterpart (A Tricksy Fox). This process begins with giving the mob a [Periapt O' Prescience](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Items-&-Blocks#periapt-o-prescience), which is visible on their person.
+Enlightenment is the process by which a nascent tricksy mob (such as a conventional Minecraft fox) becomes its Tricksy counterpart (ie. a Tricksy Fox). This process begins with giving the mob a [Periapt O' Prescience](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Items-&-Blocks#periapt-o-prescience), which is visible on their person.
 
 After this initial first step, the mob is open to new experiences to expand their worldview and understanding. The events that contribute to this understanding are called "accomplishments", of which there are many. By default, foxes become enlightened after accomplishing a visit to the Nether and Overworld.
 
