@@ -13,6 +13,9 @@ There are many possible steps on the road to enlightenment, they can differ cons
 * Visit the Overworld/Nether/End - Visit the corresponding specific dimension
 > **Note**: existing in a dimension when first given a periapt does not qualify as visiting that dimension
 * Squire - Be present when the Ender Dragon is defeated
+* Outlaw - Be present when the Warden is defeated
+* Death-Defier - Be present when the Wither is defeated
+* Inconceivable - Unobtainable
 * Cloudseeker - Reach the highest point of the Overworld
 * Outside The Box - Stand atop the Nether ceiling
 * Firetouched - Survive being reduced to a single heart by fire damage without the use of Fire Resistance effects
