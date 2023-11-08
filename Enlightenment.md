@@ -16,6 +16,9 @@ There are many possible steps on the road to enlightenment, they can differ cons
 * Outlaw - Be present when the Warden is defeated
 * Death-Defier - Be present when the Wither is defeated
 * Inconceivable - Unobtainable
+* Scholar of the Forgotten - Enter a Stronghold
+* Jailbird - Enter an Ancient City
+* Archaeologist - Enter the area of a trail ruin
 * Cloudseeker - Reach the highest point of the Overworld
 * Outside The Box - Stand atop the Nether ceiling
 * Firetouched - Survive being reduced to a single heart by fire damage without the use of Fire Resistance effects
