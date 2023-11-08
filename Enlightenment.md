@@ -23,4 +23,4 @@ There are many possible steps on the road to enlightenment, they can differ cons
 * Outside The Box - Stand atop the Nether ceiling
 * Firetouched - Survive being reduced to a single heart by fire damage without the use of Fire Resistance effects
 * Waterborne - Survive being reduced to a single heart by drowning without the use of Water Breathing effects
-* Fisherman - Hold a fish
+* Give a man a fish... - Hold a fish
