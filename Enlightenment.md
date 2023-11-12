@@ -24,3 +24,4 @@ There are many possible steps on the road to enlightenment, they can differ cons
 * Firetouched - Survive being reduced to a single heart by fire damage without the use of Fire Resistance effects
 * Waterborne - Survive being reduced to a single heart by drowning without the use of Water Breathing effects
 * Give a man a fish... - Hold a fish
+* Journeyman - Travel at least 100 chunks in a single trip via the Nether
