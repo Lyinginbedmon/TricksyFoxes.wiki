@@ -9,19 +9,19 @@ Once the mob has accrued the necessary accomplishments, it will receive the Rege
 
 # Accomplishments
 There are many possible steps on the road to enlightenment, they can differ considerably in challenge, and not all of them are necessary in its pursuit. The exact means by which a nascent mob becomes enlightened differs between different mob types.
-* Dimensional Travel - Visit any dimension via a portal
-* Visit the Overworld/Nether/End - Visit the corresponding specific dimension
-> **Note**: existing in a dimension when first given a periapt does not qualify as visiting that dimension
-* Squire - Be present when the Ender Dragon is defeated
-* Outlaw - Be present when the Warden is defeated
-* Death-Defier - Be present when the Wither is defeated
-* Inconceivable - Unobtainable
-* Scholar of the Forgotten - Enter a Stronghold
-* Jailbird - Enter an Ancient City
 * Archaeologist - Enter the area of a trail ruin
 * Cloudseeker - Reach the highest point of the Overworld
-* Outside The Box - Stand atop the Nether ceiling
+* Death-Defier - Be present when the Wither is defeated
+* Dimensional Travel - Visit any dimension via a portal
 * Firetouched - Survive being reduced to a single heart by fire damage without the use of Fire Resistance effects
-* Waterborne - Survive being reduced to a single heart by drowning without the use of Water Breathing effects
 * Give a man a fish... - Hold a fish
+* Inconceivable - Unobtainable
+* Jailbird - Enter an Ancient City
 * Journeyman - Travel at least 100 chunks in a single trip via the Nether
+* Outlaw - Be present when the Warden is defeated
+* Outside The Box - Stand atop the Nether ceiling
+* Scholar of the Forgotten - Enter a Stronghold
+* Squire - Be present when the Ender Dragon is defeated
+* Visit the Overworld/Nether/End - Visit the corresponding specific dimension
+> **Note**: existing in a dimension when first given a periapt does not qualify as visiting that dimension
+* Waterborne - Survive being reduced to a single heart by drowning without the use of Water Breathing effects
