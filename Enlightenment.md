@@ -15,7 +15,7 @@ There are many possible steps on the road to enlightenment, they can differ cons
 * Dimensional Travel - Visit any dimension via a portal
 * Firetouched - Survive being reduced to a single heart by fire damage without the use of Fire Resistance effects
 * Give a man a fish... - Hold a fish
-* Inconceivable - Unobtainable
+* Inconceivable - Unobtainable without the use of commands
 * Jailbird - Enter an Ancient City
 * Journeyman - Travel at least 100 chunks in a single trip via the Nether
 * Outlaw - Be present when the Warden is defeated
