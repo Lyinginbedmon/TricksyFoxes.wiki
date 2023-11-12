@@ -13,6 +13,7 @@ There are many possible steps on the road to enlightenment, they can differ cons
 * Cloudseeker - Reach the highest point of the Overworld
 * Death-Defier - Be present when the Wither is defeated
 * Dimensional Travel - Visit any dimension via a portal
+* Eyes Unclouded - Experience the Blindness effect
 * Firetouched - Survive being reduced to a single heart by fire damage without the use of Fire Resistance effects
 * Give a man a fish... - Hold a fish
 * Inconceivable - Unobtainable without the use of commands
