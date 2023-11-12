@@ -1,5 +1,6 @@
 # [Home](https://github.com/Lyinginbedmon/TricksyFoxes/wiki)
 * ## [Enlightenment](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Enlightenment)
+* * ### [Accomplishments](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Enlightenment#accomplishments)
 * ## [Items & Blocks](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Items-&-Blocks)
 * ## [Tricksy Foxes](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Tricksy-Foxes)
 * ## [Behaviour Trees](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Behaviour-Trees)
