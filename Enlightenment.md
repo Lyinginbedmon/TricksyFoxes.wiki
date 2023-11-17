@@ -3,7 +3,7 @@
 
 Enlightenment is the process by which a nascent tricksy mob (such as a conventional Minecraft fox) becomes its Tricksy counterpart (ie. a Tricksy Fox). This process begins with giving the mob a [Periapt O' Prescience](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Items-&-Blocks#periapt-o-prescience), which is visible on their person.
 
-After this initial step, the mob is open to new experiences to expand their worldview and understanding. The events that contribute to this understanding are called "accomplishments", of which there are many. By default, foxes become enlightened after accomplishing a visit to the Nether and Overworld.
+After this initial step, the mob is open to new experiences to expand their worldview and understanding. The events that contribute to this understanding are called "accomplishments", of which there are many. By default, foxes become enlightened after accomplishing a visit to the Nether and Overworld, but this can be changed using datapacks.
 
 Once the mob has accrued the necessary accomplishments, it will receive the Regeneration status effect and, after 15 seconds, will be converted to its enlightened Tricksy form (usually in a state of some confusion and/or panic, but not to worry this is quite normal).
 
