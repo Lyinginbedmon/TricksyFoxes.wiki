@@ -4,6 +4,14 @@
 ![A Bottle O' Prescience placed in the world as a decoration](https://github.com/Lyinginbedmon/TricksyFoxes/assets/7865059/a695e3b5-4cd0-41b3-ac57-f24465a55847)
 [Prescience](https://www.google.com/search?q=prescience+meaning) is a substance resulting from the combination of a Bottle O' Enchanting and an Amethyst Shard. It is a relatively large bottle and can be placed, emitting a low light level.
 
+# Clockwork Friar
+This upgraded version of the Work Table is twice the size, but as a benefit is both able to hold a specific recipe in its inventory and able to siphon necessary ingredients for that recipe for neighbouring inventories instead of requiring that they be piped in somehow. Whilst the recipe can be specified using any appropriate items, the friar will also use any item that fulfils the needs of its recipe, such as the use of any kind of plank to create a chest instead of only the type(s) used in its inventory slots. In addition to its size, it also takes 1 second (20 ticks) to craft, spitting out the product into the world similar to a dropper (though it will not deposit into inventories like a dropper does).
+
+Finally, the friar will attempt to craft when given a redstone pulse OR when activated by right-clicking. This makes it very useful for interfacing with behaviour trees using the [Activate Block](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/-tricksy) leaf node.
+
+# Work Table
+The work Table is, at its core, simply a crafting table with extra storage, allowing you to leave items inside of it whilst retrieving additional items needed for recipes. Additionally however, it can be given a redstone pulse to craft using its inventory if at all possible. The resulting product (if any) is then stored in an inventory slot accessible from below, such as by a hopper.
+
 # Periapt O' Prescience
 This periapt is a [Bottle O' Prescience](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Items-&-Blocks#bottle-o-prescience) on a Lead, allowing it to be given to a mob to wear around its neck. The periapt helps the mob to comprehend both what they experience as well as the implications of those experiences, speeding their way towards enlightenment.
 
