@@ -10,7 +10,7 @@ The calculation can be based on the result of a descendant node (as with most de
 Every tick, the behaviour tree updates by following the path laid out through the nodes based on their result. If a node returns failure, the path generally continues until another node returns a different result, but this is subject to how the tree is structured.
 
 # The Editor
-As behaviour trees are complex objects consisting of discrete individual nodes each with their own functions and input variables, version 2.0 introduces a [thorough dedicated editor system](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/The Editor) for manipulating them.
+As behaviour trees are complex objects consisting of discrete individual nodes each with their own functions and input variables, version 2.0 introduces a [thorough dedicated editor system](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/The-Editor) for manipulating them.
 
 # Node Types
 * [Control Flow](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Behaviour-Trees#control-flow)
