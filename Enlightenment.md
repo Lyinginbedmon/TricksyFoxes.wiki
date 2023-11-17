@@ -5,7 +5,7 @@ Enlightenment is the process by which a nascent tricksy mob (such as a conventio
 
 After this initial step, the mob is open to new experiences to expand their worldview and understanding. The events that contribute to this understanding are called "accomplishments", of which there are many. By default, foxes become enlightened after accomplishing a visit to the Nether and Overworld, but this can be changed using datapacks.
 
-Once the mob has accrued the necessary accomplishments, it will receive the Regeneration status effect and, after 15 seconds, will be converted to its enlightened Tricksy form (usually in a state of some confusion and/or panic, but not to worry this is quite normal).
+Once the mob has accrued the necessary accomplishments, it will receive the Regeneration status effect and, after 15 seconds, will be converted to its enlightened Tricksy form (usually in a state of some confusion and/or panic, but not to worry this is quite normal). They can then be apprenticed using a [Sage Hat](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Items-&-Blocks#sage-hat).
 
 # Accomplishments
 There are many possible steps on the road to enlightenment, they can differ considerably in challenge, and not all of them are necessary in its pursuit. The exact means by which a nascent mob becomes enlightened differs between different mob types.
