@@ -1,6 +1,6 @@
-The editor is the means by which behaviour trees are manipulated in order to achieve the desired result. It is broken down into a sort of Matryoshka Doll of nested sub-screens in order to hyperfocus on the aspect that the user wishes to alter.
+The editor is the means by which [behaviour trees](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Behaviour-Trees) are manipulated in order to achieve the desired result. It is broken down into a sort of Matryoshka Doll of nested sub-screens in order to hyper-focus on the specific aspect that the user wishes to alter.
 
-The first step to using the editor is to open the behaviour tree screen of a fox from their inventory screen.
+The first step to using the editor is to open the behaviour tree screen of a mob from their inventory screen.
 
 # The Behaviour Tree screen
 This screen displays the entire behaviour tree the fox is currently using. From here, you can drag the tree around to follow what it does, and you can click on specific nodes to enter the Node screen. This screen chiefly deals in the addition and deletion of nodes, by hovering over a given node two opposing buttons will be displayed: Delete and Add.
