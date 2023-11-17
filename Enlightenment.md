@@ -8,7 +8,9 @@ After this initial step, the mob is open to new experiences to expand their worl
 Once the mob has accrued the necessary accomplishments, it will receive the Regeneration status effect and, after 15 seconds, will be converted to its enlightened Tricksy form (usually in a state of some confusion and/or panic, but not to worry this is quite normal). They can then be apprenticed using a [Sage Hat](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Items-&-Blocks#sage-hat).
 
 # Accomplishments
-There are many possible steps on the road to enlightenment, they can differ considerably in challenge, and not all of them are necessary in its pursuit. The exact means by which a nascent mob becomes enlightened differs between different mob types.
+There are many possible steps on the road to enlightenment, they can differ considerably in challenge, and not all of them are necessary in its pursuit. The exact means by which a nascent mob becomes enlightened differs between different mob types and can be altered using datapacks.
+
+To see a full list of available accomplishments, use the `/tricksy accomplishments list` command.
 * Archaeologist - Enter the area of a trail ruin
 * Cloudseeker - Reach the highest point of the Overworld
 * Death-Defier - Be present when the Wither is defeated
