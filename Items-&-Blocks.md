@@ -4,6 +4,11 @@
 ![A Bottle O' Prescience placed in the world as a decoration](https://github.com/Lyinginbedmon/TricksyFoxes/assets/7865059/a695e3b5-4cd0-41b3-ac57-f24465a55847)
 [Prescience](https://www.google.com/search?q=prescience+meaning) is a substance resulting from the combination of a Bottle O' Enchanting and an Amethyst Shard. It is a relatively large bottle and can be placed, emitting a low light level.
 
+# Prescient Candle
+The Prescient Candle is a result of combining string, honeycomb, and a Bottle O' Prescience. By sneak + right-clicking an enlightened mob, it can be linked to them (a candle can only be linked to one mob at a time). When placed, it can then be right-clicked to view the activity of that mob's behaviour tree in real-time, making it extremely useful for troubleshooting behaviours.
+
+Additionally, the candle will produce a redstone signal when attached to a comparator. The intensity of this signal can be altered by the linked mob using the Pray leaf node at any prescient candle. This allows the candle to transmit redstone signals from the behaviour tree system across any distance and even between dimensions.
+
 # Clockwork Friar
 This upgraded version of the Work Table is twice the size, but as a benefit is both able to hold a specific recipe in its inventory and able to siphon necessary ingredients for that recipe for neighbouring inventories instead of requiring that they be piped in somehow. Whilst the recipe can be specified using any appropriate items, the friar will also use any item that fulfils the needs of its recipe, such as the use of any kind of plank to create a chest instead of only the type(s) used in its inventory slots. In addition to its size, it also takes 1 second (20 ticks) to craft, spitting out the product into the world similar to a dropper (though it will not deposit into inventories like a dropper does).
 
