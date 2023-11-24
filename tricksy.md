@@ -2,7 +2,7 @@
 
 ## /tricksy enlighten
 
-This variation of the mod allows for the immediate enlightenment of a specific mob, if it can be enlightened at all (even with unobtainable [accomplishments](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Enlightenment#accomplishments) such as Inconceivable)
+This variation of the command allows for the immediate enlightenment of a specific mob, if it can be enlightened at all (even with unobtainable [accomplishments](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Enlightenment#accomplishments) such as Inconceivable)
 
 ## /tricksy accomplishments
 
