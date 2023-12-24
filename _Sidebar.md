@@ -3,7 +3,7 @@
 * * ### [Accomplishments](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Enlightenment#accomplishments)
 * ## [/tricksy](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/-tricksy)
 * ## [Items & Blocks](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Items-&-Blocks)
-* ## [Tricksy Foxes](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Tricksy-Foxes)
+* ## [Mobs](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Mobs)
 * ## [The Editor](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/The-Editor)
 * ## [Behaviour Trees](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Behaviour-Trees)
 * * ### [Leaf nodes](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Leaf-Nodes)
