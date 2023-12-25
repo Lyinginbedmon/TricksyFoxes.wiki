@@ -1,4 +1,6 @@
-Since a behaviour tree system can largely be said to be only as useful as the extent of its available leaf nodes, this page attempts to categorise and detail all the various actions that enlightened mobs can undertake.
+Leaf nodes perform an action, typically something simple like dropping a held item or sleeping, and never have child nodes. They are akin to the leaves on the branches of a tree, and are also known as "action" nodes.
+
+Since a behaviour tree system can largely be said to be only as useful as the extent of its available leaf nodes, there are numerous potential actions that enlightened mobs can undertake.
 # Index
 * [Combat](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Leaf-Nodes/#Combat)
 * [Complex](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Leaf-Nodes/#Complex)
