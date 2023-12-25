@@ -1,7 +1,7 @@
 # [Home](https://github.com/Lyinginbedmon/TricksyFoxes/wiki)
 * ## [Enlightenment](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Enlightenment)
 * * ### [Accomplishments](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Enlightenment#accomplishments)
-* ## [/tricksy](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/-tricksy)
+* ## [/tricksy](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/tricksy)
 * ## [Items & Blocks](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Items-&-Blocks)
 * ## [Mobs](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Mobs)
 * ## [The Editor](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/The-Editor)
