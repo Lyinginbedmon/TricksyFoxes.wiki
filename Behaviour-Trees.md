@@ -15,45 +15,7 @@ Every tick, the behaviour tree updates by following the path laid out through th
 As behaviour trees are complex objects consisting of discrete individual nodes each with their own functions and input variables, version 2.0 introduces a [thorough dedicated editor system](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/The-Editor) for manipulating them.
 
 # Node Types
-* [Control Flow](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Behaviour-Trees#control-flow)
-* [Leaf](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Behaviour-Trees#leaf)
-* [Condition](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Behaviour-Trees#condition)
-* [Decorator](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Behaviour-Trees#decorator)
-
-# Control Flow
-As the name may imply, these nodes control how activity flows through the tree. In other systems they are referred to generically as "selector" or "fallback" nodes.
-* ## Sequential
-This variant will proceed through its child nodes one after another, until either all of them have succeeded or one has failed. This represents the majority of automation needs.
-* ## Selector
-This variant will identify the first viable child node it has and continue executing it until it returns an end state (either success or failure). This allows the behaviour tree to examine different possible courses of action.
-* ## Reactive
-This variant will execute all of its child nodes simultaneously until any of them fail or all of them return success. This is most useful for performing a behaviour only as long as a certain condition is valid, or for combining multiple conditions together.
-
-# Leaf
-Leaf nodes perform an action, typically something simple like dropping a held item or sleeping, and never have child nodes. They are akin to the leaves on the branches of a tree, and are also known as "action" nodes.
-
-There are many leaf node variants available, [see their page](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Leaf-Nodes) for further details.
-
-# Condition
-These nodes perform a simple check and return success or failure. These nodes allow the mob to adjust its behaviour according to its circumstances, such as by sleeping only when its health is sufficiently low.
-
-# Decorator
-Decorator nodes always have a single child node and either alter their own result based on the result of the child or alter the behaviour of the child node in some fashion.
-* ## Inverter
-This decorator always returns the opposite value of the child node, either success when it fails or failure when it succeeds. If the child node returns that it is still running, the inverter does as well. This is particularly useful to reverse the output of a condition, allowing the mob to react when a condition _isn't_ met.
-* ## Force Failure
-The only end state this node will only ever return is failure, regardless the actual state returned by its child node. An example of usage would be to ensure a selector runs a momentary action (such as cycling a list value or setting an attack target) without ending the present tick.
-* ## Force Success
-Similar to the Always Failure decorator, this node will only return success, excepting their child node is running. This can be useful if you want a sequence to continue regardless of whether or not an action was successful.
-* ## Delay
-> **Inputs**: The number of seconds to delay (default: 1)
-
-A delay node will wait a certain number of seconds before executing the child node as normal. This is useful if the mob needs to wait for a period inbetween actions, such as to wait for a furnace to smelt something or to flip a lever to close a sluggish redstone door after opening it.
-* ## Repeat
-> **Inputs**: The number of times to repeat (default: 4)
-
-This decorator will return running until its child node has been run a certain number of times or returns failure. An example usage might be to drain up to N items from a container at a time.
-* ## Retry
-> **Inputs**: The number of times to retry (default: 4)
-
-Similar to Repeat, this node will repeatedly run its child node until either a certain number of attempts have been made or it returns success.
+* [Control Flow](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Control-Flow-nodes)
+* [Leaf](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Leaf-nodes)
+* [Condition](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Condition-nodes)
+* [Decorator](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Decorator-nodes)
