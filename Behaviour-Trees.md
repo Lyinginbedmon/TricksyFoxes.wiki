@@ -1,6 +1,6 @@
 Behaviours trees are a popular AI architecture that has been utilised in numerous video games over the years. In [Tricksy Foxes](https://github.com/Lyinginbedmon/TricksyFoxes/wiki), they are the origin of the "Tricksy" aspect which the mod is built around, allowing enlightened mobs to be taught to perform various tasks as needed.
-![An example behaviour tree](https://github.com/Lyinginbedmon/TricksyFoxes/assets/7865059/562c87b6-69c0-42b7-851d-63c865c71b33)
-_An earlier view of the behaviour tree during development_
+![An example behaviour tree](https://github.com/Lyinginbedmon/TricksyFoxes/assets/7865059/08819272-2410-415f-9a17-dccb0fee10cf)
+_An example behaviour tree, viewed through a prescient candle_
 
 Trees are built from a variety of interconnected nodes. Each node performs a specific function, and taken as a whole they provide a flexible and dynamic AI system. The nodes available, and their associated variants, to enlightened mobs are explained below. Many nodes additionally accept input values derived from one or more [whiteboards](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Whiteboards), depending on their exact variant, allowing them to alter their function according to context.
 
