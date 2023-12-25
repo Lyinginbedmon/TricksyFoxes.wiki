@@ -20,7 +20,7 @@ The work Table is, at its core, simply a crafting table with extra storage, allo
 
 # Items
 ## Periapt O' Prescience
-This periapt is a [Bottle O' Prescience](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Items-&-Blocks#bottle-o-prescience) on a Lead, allowing it to be given to a mob to wear around its neck. The periapt helps the mob to comprehend both what they experience as well as the implications of those experiences, speeding their way towards enlightenment.
+This periapt is a [Bottle O' Prescience](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Items-&-Blocks#bottle-o-prescience) on a Lead, allowing it to be given to a mob to wear around its neck. The periapt helps the mob to comprehend both what they experience as well as the implications of those experiences, speeding their way towards [enlightenment](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Enlightenment).
 
 ## Prescient Scroll
 The Prescient Scroll is a result of imbuing a sheet of Paper with a little bit of insight, and allows the player to mark various things for use in a [whiteboard](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Whiteboards).
