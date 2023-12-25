@@ -10,4 +10,4 @@
 * * #### [Decorator nodes](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Decorator-Nodes)
 * * #### [Condition nodes](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Condition-Nodes)
 * * #### [Leaf nodes](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Leaf-Nodes)
-* * ### [Whiteboards](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Whiteboards)
+* ## [Whiteboards](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Whiteboards)
