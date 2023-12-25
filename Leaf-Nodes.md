@@ -408,14 +408,14 @@ Erases the contents of the given reference.
 
 > **Cooldown**: 1 second
 
-Organises the contents of the given reference into a series of ascending columns radiating away from the given position. This is useful for contexts like branch mining.
+Organises the contents of the given reference into a series of ascending columns radiating away from the given position. This is useful for contexts like branch mining. Returns failure if there is nothing to sort.
 
 * ## Contiguous Sort
 > **Inputs**: A non-system position or entity reference and a position (default: the mob's current position)
 
 > **Cooldown**: 1 second
 
-Organises the contents of the given reference to minimise distance between points. This is useful for most common generic mining contexts, such as chopping down trees or harvesting crops, as it minimises the amount the mob has to move around.
+Organises the contents of the given reference to minimise distance between points. This is useful for most common generic mining contexts, such as chopping down trees or harvesting crops, as it minimises the amount the mob has to move around. Returns failure if there is nothing to sort.
 
 * ## Copy Value
 > **Inputs**: A non-system whiteboard reference (default: empty)
@@ -434,11 +434,11 @@ Cycles the value of the given reference, placing the first entry in the list at 
 
 > **Cooldown**: 1 second
 
-Organises the contents of the given reference by distance to the given point, either ascending or descending.
+Organises the contents of the given reference by distance to the given point, either ascending or descending. Returns failure if there is nothing to sort.
 
 * ## Vertical Sort
 > **Inputs**: A non-system position or entity reference and a yes/no (default: no) to sort bottom->up instead of top->down
 
 > **Cooldown**: 1 second
 
-Organises the contents of the given reference by X and Z value with descending (optionally: ascending) Y values. This is useful for digging shafts and strip mining.
+Organises the contents of the given reference by X and Z value with descending (optionally: ascending) Y values. This is useful for digging shafts and strip mining. Returns failure if there is nothing to sort.
