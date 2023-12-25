@@ -382,7 +382,7 @@ Causes the goat to launch itself into the air with the goal of hopefully landing
 
 > **Cooldown**: 1 second
 
-Causes the fox to pray at a prescient candle at the given position, altering its redstone signal output to the given number.
+Causes the fox to pray at a [prescient candle](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Items-&-Blocks#prescient-candle) at the given position, altering its redstone signal output to the given number.
 
 * ## Stance
 > **Exclusivity**: Only available to Tricksy Foxes
