@@ -7,7 +7,7 @@ Whilst all whiteboards of all types start with a selection of values already ava
 There are currently 5 main types of whiteboard object:
 
 # Number
-A simple number ranging from 0 to <functionally infinite>, such as the current total armour of a fox.
+A simple number ranging from 0 to [functionally infinite], such as the current total armour of a fox.
 
 # Boolean
 A simple yes/no value, such as whether the fox has its hands full or is on the ground.
