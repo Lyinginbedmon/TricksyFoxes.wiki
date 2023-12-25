@@ -31,3 +31,7 @@ This decorator will return running until its child node has been run a certain n
 > **Inputs**: The number of times to retry (default: 4)
 
 Similar to Repeat, this node will repeatedly run its child node until either a certain number of attempts have been made or it returns success.
+
+* ## Wait For Cooldown
+
+This decorator will only fire if its child node (and all of its child nodes, if any) are not currently on cooldown, otherwise it will return running.
