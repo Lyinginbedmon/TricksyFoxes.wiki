@@ -16,6 +16,6 @@ As behaviour trees are complex objects consisting of discrete individual nodes e
 
 # Node Types
 * [Control Flow](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Control-Flow-nodes)
-* [Leaf](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Leaf-nodes)
-* [Condition](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Condition-nodes)
 * [Decorator](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Decorator-nodes)
+* [Condition](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Condition-nodes)
+* [Leaf](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Leaf-nodes)
