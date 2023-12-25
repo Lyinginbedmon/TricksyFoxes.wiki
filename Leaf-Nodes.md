@@ -17,22 +17,22 @@ Since a behaviour tree system can largely be said to be only as useful as the ex
 These variants all relate to committing adorable violence. Enlightenment is rarely safeguarded solely through pacifism after all.
 
 * ## Bow Attack
-> **Inputs**: An entity, a minimum number of seconds to draw before firing (default: 1)
+> **Inputs**: An entity (default: the mob's current attack target), a minimum number of seconds to draw before firing (default: 1)
 
 Makes the mob attack the given entity with a bow held in its main hand.
 
 * ## Crossbow Attack
-> **Inputs**: An entity
+> **Inputs**: An entity (default: the mob's current attack target)
 
 Makes the mob attack the given entity with a crossbow in its main hand. This includes drawing the crossbow before firing if necessary.
 
 * ## Melee Attack
-> **Inputs**: An entity
+> **Inputs**: An entity (default: the mob's current attack target)
 
 Makes the mob attack the given entity with whatever is held in its main hand. Returns failure if the entity is too far away or the attack was otherwise unsuccessful, as well as if the target entity is the mob itself.
 
 * ## Potion Attack
-> **Inputs**: An entity
+> **Inputs**: An entity (default: the mob's current attack target)
 
 Makes the mob throw a splash or lingering potion in its main hand at the given entity.
 
@@ -41,8 +41,13 @@ Makes the mob throw a splash or lingering potion in its main hand at the given e
 
 Sets or clears the mob's attack target. This has no effect by itself but serves as a means of altering the corresponding system variable. Returns failure if the given entity is a non-viable target (such as an item entity).
 
+* ## Shield Against
+> **Inputs**: An entity (default: the mob's current attack target)
+
+Makes the mob use a shield in its main-hand to defend against the given entity. Note that this action will run indefinitely, so is best used with a reactive control flow node.
+
 * ## Trident Attack
-> **Inputs**: An entity
+> **Inputs**: An entity (default: the mob's current attack target)
 
 Makes the mob throw a trident held in its main hand at the given entity after a 1 second draw time.
 
@@ -178,10 +183,30 @@ Values above 3 or below 0 are clamped to be 3 or 0 respectively.
 
 # Miscellaneous
 
+* ## Bark
+> **Inputs**: A number between 0 and 4
+
+Causes the mob to issue an audible and visible alert, corresponding to the input number, discernible for up to 3 seconds
+* 0 = None
+* 1 = Happy
+* 2 = Curious
+* 3 = Confused
+* 4 = Alert
+
 * ## Go To
 > **Inputs**: A block position
 
 Causes the mob to move towards the given position, if possible. Only returns failure if no path to the position exists.
+
+* ## Look Around
+> **Inputs**: A number (default: 4)
+
+Causes the mob to look at a random position for a given number of seconds.
+
+* ## Look At
+> **Inputs**: A position or entity (default: the mob's attack target)
+
+Makes the mob look at the given target. Note that this does not update their looking afterwards, should they or the target move from their initial position.
 
 * ## Set Home
 > **Inputs**: A block position
@@ -191,10 +216,19 @@ Sets or clears the mob's home position. This has no effect by itself but serves 
 * ## Sleep
 Puts the mob to sleep. Whilst in this state undisturbed, they regain health at a rate of half a heart per second. This variant fails if the mob takes damage or is no longer on solid ground, but otherwise will continue endlessly. It's therefore best to tie it together with a condition inside of a Reactive control node.
 
+* ## Stop
+
+Ceases any active pathfinding activity, causing the mob to stop wherever it is currently standing
+
 * ## Wait
 > **Inputs**: A duration integer (1 by default)
 
 Makes the mob take no action for a number of seconds. This can be useful when an external process needs time to complete before the mob does something else, like waiting for a furnace to smelt.
+
+* ## Wander
+> **Inputs**: A position or region and a number (default: 4) defining how far to wander from the position
+
+Makes the mob try to move to a random accessible position within the area. Returns failure if it cannot readily find anywhere to go.
 
 ***
 
