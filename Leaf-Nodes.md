@@ -68,7 +68,7 @@ Attempts to attack the given entity with whatever the mob has available in its m
 
 Attempts to approach and break the block at the given position, if possible.
 
-# Go Pick Up
+* ## Go Pick Up
 > **Inputs**: An entity
 
 Attempts to approach and pick up the given item, if possible.
