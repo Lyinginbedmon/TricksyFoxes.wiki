@@ -22,4 +22,4 @@ A creature in the world, such as whatever the fox is currently attacking or its 
 An item or stack of items, like the fox's helmet or sword. Item values can be treated as numbers, specifying how many items are in the stack.
 
 # Region
-A special coordinate value, combining two positions to define a cubic space within the world.
+A special coordinate value, combining two positions to define a cubic space within the world. **Note**: In order to limit lag, regions greater in size than 256x256x256 are treated as only that large when performing a search, and such searches can only return 256 values at most.
