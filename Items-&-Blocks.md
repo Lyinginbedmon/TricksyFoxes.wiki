@@ -34,6 +34,9 @@ To select a value type, hold shift and right-click the note in your inventory to
 * Entities - Shift + right-click the creature with the note
 * Positions - Shift + right-click the block with the note. This will also store what side of the block was targeted, which is useful for managing furnaces and the like.
 
+## Sage Fan
+These dyeable fans are the ultimate expression of ones' dramatic flair. They can also be used to deliver a variety of orders to master tricksy mobs. Simply point at the target and hold right-click, then scroll to select which specific order is desired, then release right-click to disseminate the order. For added specificity, mobs will only accept orders from a valid sage and a sage fan matching the colour of their garments (if they have any).
+
 ## Sage Hat
 A Sage Hat is vital to impressing upon enlightened mobs that you are to be respected. It is crafted with Gold Ingots, an Amethyst Shard, and Leather and provides the same properties as a Leather Helmet.
 
@@ -41,3 +44,9 @@ Right-clicking an enlightened mob will store the player's UUID inside of the hat
 
 ## Scripture
 A Scripture is a hefty tome crafted with eight (8) [Prescient Scrolls](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Items-&-Blocks#prescient-scroll) and a Book & Quill, and is used for the storing, reviewing, and pasting of entire behaviour trees. The contained tree can be viewed in a read-only fashion by right-clicking, and can be sealed by crafting the scripture with any candle to prevent it from being overwritten in future.
+
+## Sealing Ofuda
+Dropped by the Onryoji, these seals are thrown weapons that replicate boss' distinct attack of the same name, creating a projectile which binds to the first creature it passes through and then sticks itself against whatever block it hits. So long as the seal persists, the victim is afflicted with Weakness and Poison and is dragged towards the seal by a magical chain.
+
+## Token of Mastery
+Dropped by the Onryoji, these tokens can advance a mob by one enlightenment step (either nascent to apprentice or apprentice to master), twice before breaking. This makes them useful for resummoning the Onryoji as well as in expediting the enlightenment process of other mobs.
