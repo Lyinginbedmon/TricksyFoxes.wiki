@@ -327,7 +327,7 @@ Identifies the all matching item entities (or all if no filter is provided) arou
 
 > **Cooldown**: 1 second
 
-Identifies all minable blocks around the given position or within the given region.
+Identifies all minable blocks (blocks with hardness of 0 or greater and a collision box) around the given position or within the given region.
 
 * ## Nearby Spaces
 > **Inputs**: A region or position around which to search (default: the mob's position), a range to search (default: 4 blocks)
