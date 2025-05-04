@@ -11,7 +11,7 @@ This upgraded version of the Work Table is twice the size, but as a benefit is b
 Finally, the friar will attempt to craft when given a redstone pulse OR when activated by right-clicking. This makes it very useful for interfacing with behaviour trees using the [Activate Block](https://github.com/Lyinginbedmon/TricksyFoxes/wiki/Leaf-Nodes/#activate-block) leaf node.
 
 ## Prescient Candle
-The Prescient Candle is a light-emitting block resulting from the combining of string, honeycomb, and a Bottle O' Prescience. By sneak + right-clicking an enlightened mob, it can be linked to them (a candle can only be linked to one mob at a time). When placed, it can then be right-clicked to view the activity of that mob's behaviour tree in real-time, making it extremely useful for troubleshooting behaviours.
+The Prescient Candle is a light-emitting block resulting from the combining of string, honeycomb, and a Bottle O' Prescience. By sneak + right-clicking an enlightened mob, it can be linked to them (a candle can only be linked to one mob at a time). When placed, it can then be right-clicked to view the activity of that mob's behaviour tree in real-time, making it extremely useful for troubleshooting behaviours. For server performance reasons, this functionality can also be disabled in the server config.
 
 Additionally, the candle will produce a redstone signal when attached to a comparator. The intensity of this signal can be altered by the linked mob using the Pray leaf node at any prescient candle. This allows the candle to transmit redstone signals from the behaviour tree system across any distance and even between dimensions.
 
