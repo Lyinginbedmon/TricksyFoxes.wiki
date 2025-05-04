@@ -284,6 +284,24 @@ Offsets the first position a number of steps by the direction of the second. For
 # Search
 These actions scan an area in the world and return what they can find.
 
+* ## Get Blocks
+> **Inputs**: A region or position around which to search (default: the mob's position), a range to search (default: 4 blocks)
+
+> **Outputs**: A list of positions
+
+> **Cooldown**: 1 second
+
+Identifies all blocks within the search area.
+
+* ## Get Crops
+> **Inputs**: A region or position around which to search (default: the mob's position), a range to search (default: 4 blocks)
+
+> **Outputs**: A list of positions
+
+> **Cooldown**: 1 second
+
+Identifies all blocks within the search area with the `#crops` block tag. Note that this does not discriminate between freshly-planted seeds and fully-grown crops, nor between stems and fruits.
+
 * ## Nearby Blocks
 > **Inputs**: A region or position around which to search (default: the mob's position), a range to search (default: 4 blocks), and an optional position or item filter (default: stone)
 
