@@ -309,7 +309,7 @@ Identifies all blocks within the search area with the `#crops` block tag. Note t
 
 > **Cooldown**: 1 second
 
-Identifies all matching blocks (or all stone blocks if no filter is provided) around the given position or within the given region. The filter will match by item stack (ie. the block's state when in your inventory) or by matching to a position in the same world (eg. a diamond ore block deliberately placed nearby)
+Identifies all matching blocks (or all stone blocks if no filter is provided) around the given position or within the given region. The filter will match by item stack (ie. the block's state when in your inventory) or by matching to a position in the same world (eg. a diamond ore block deliberately placed nearby). Note that the filter does NOT try to match blockstate values, such as whether a given crop block is fully grown.
 
 * ## Nearby Creatures
 > **Inputs**: A region or position around which to search (default: the mob's position), a range to search (default: 4 blocks), and an optional entity filter (default: monsters)
